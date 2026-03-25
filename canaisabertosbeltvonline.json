@@ -1,0 +1,46 @@
+{
+  "channels": [
+    {
+      "title": "SBT HD",
+      "category": "ABERTO",
+      "image": "https://explouddev.com/maxnettv/logos/mntv_sbt0001.png",
+      "sources": [
+        "https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+        "https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/playlist.m3u8",
+        "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/chunklist.m3u8",
+        "https://iptv.vivatele.com/live/viva_padrao/viva2384/2.m3u8"
+      ]
+    },
+    {
+      "title": "RECORD TV HD",
+      "category": "ABERTO",
+      "image": "https://explouddev.com/maxnettv/logos/mntv_record0001.png",
+      "sources": [
+        "https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8"
+      ]
+    },
+    {
+      "title": "BAND",
+      "category": "ABERTO",
+      "image": "https://explouddev.com/maxnettv/logos/mntv_band0001.png",
+      "sources": [
+        "https://iptv.vivatele.com:443/live/viva_padrao/viva2384/3.m3u8"
+      ]
+    },
+    {
+      "title": "REDE TV!",
+      "category": "ABERTO",
+      "image": "https://explouddev.com/maxnettv/logos/mntv_redetv0001.png",
+      "sources": [
+        "https://video04.logicahost.com.br/tvpampa/tvpampa/chunklist_w1215849527.m3u8"
+      ]
+    }
+  ],
+  "config": {
+    "aviso": {
+      "ativo": false,
+      "mensagem": "",
+      "botao": "FECHAR"
+    }
+  }
+}
